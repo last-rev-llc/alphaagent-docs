@@ -1,0 +1,35 @@
+:root {
+  --ifm-color-primary: #0d3a5e;
+  --ifm-color-primary-dark: #0b3455;
+  --ifm-color-primary-darker: #0a314f;
+  --ifm-color-primary-darkest: #082841;
+  --ifm-color-primary-light: #0f4067;
+  --ifm-color-primary-lighter: #11456d;
+  --ifm-color-primary-lightest: #145884;
+  --ifm-code-font-size: 94%;
+  --ifm-heading-font-family: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --ifm-font-family-base: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+html[data-theme='dark'] {
+  --ifm-color-primary: #69b3ff;
+  --ifm-color-primary-dark: #49a4ff;
+  --ifm-color-primary-darker: #389cff;
+  --ifm-color-primary-darkest: #0c84ff;
+  --ifm-color-primary-light: #89c2ff;
+  --ifm-color-primary-lighter: #9acaff;
+  --ifm-color-primary-lightest: #cae5ff;
+}
+
+.footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+.theme-doc-markdown header h1 {
+  line-height: 1.15;
+}

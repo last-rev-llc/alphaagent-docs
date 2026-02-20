@@ -1,0 +1,38 @@
+[
+  {
+    "id": "github",
+    "name": "GitHub",
+    "docs": "https://docs.github.com/apps/oauth-apps",
+    "authType": "oauth"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "docs": "https://developers.google.com/identity/protocols/oauth2",
+    "authType": "oauth"
+  },
+  {
+    "id": "atlassian",
+    "name": "Atlassian",
+    "docs": "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/",
+    "authType": "oauth"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "docs": "https://developers.linear.app/docs/oauth/authentication",
+    "authType": "oauth"
+  },
+  {
+    "id": "contentful",
+    "name": "Contentful",
+    "docs": "https://www.contentful.com/developers/docs/references/authentication/",
+    "authType": "oauth_or_api_key"
+  },
+  {
+    "id": "netlify",
+    "name": "Netlify",
+    "docs": "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+    "authType": "oauth"
+  }
+]

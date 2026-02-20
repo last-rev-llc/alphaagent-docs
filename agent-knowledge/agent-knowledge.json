@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-02-20T05:37:44.801Z",
+  "docsSiteVersion": "0.1.0",
+  "docsCount": 29,
+  "docs": [
+    {
+      "source": "docs/apps-settings/apps.md",
+      "route": "/apps-settings/apps",
+      "title": "Apps",
+      "description": "Create, configure, and validate assistant apps.",
+      "excerpt": "- Owner: Yes - Admin: Yes - Member: No (unless explicitly delegated by policy)"
+    },
+    {
+      "source": "docs/apps-settings/settings.md",
+      "route": "/apps-settings/settings",
+      "title": "Settings",
+      "description": "Environment and workspace settings for reliable operations.",
+      "excerpt": "- Owner: Yes - Admin: Yes (subject to policy) - Member: No"
+    },
+    {
+      "source": "docs/channels/channel-setup-checklist.md",
+      "route": "/channels/channel-setup-checklist",
+      "title": "Channel Setup Checklist",
+      "description": "Repeatable checklist for safe channel onboarding and verification.",
+      "excerpt": "- [ ] Role is Owner or Admin - [ ] Required integration credentials are present - [ ] Routing dependencies enabled"
+    },
+    {
+      "source": "docs/channels/overview.md",
+      "route": "/channels/overview",
+      "title": "Channels Overview",
+      "description": "Channel setup and routing behavior across supported communication surfaces.",
+      "excerpt": "Channels define how users and systems send/receive assistant interactions. - Owner: Yes - Admin: Yes"
+    },
+    {
+      "source": "docs/channels/slack.md",
+      "route": "/channels/slack",
+      "title": "Slack Channel Setup",
+      "description": "Configure and validate Slack channel routing.",
+      "excerpt": "Slack routing is a core channel path in shared product architecture. - Valid Slack app credentials - Routing and gateway dependencies enabled for your deployment"
+    },
+    {
+      "source": "docs/core-concepts/product-model.md",
+      "route": "/core-concepts/product-model",
+      "title": "Product Model",
+      "description": "How AlphaAgent, AlphaClaw, and OpenClaw map to auth, deployment, and account boundaries.",
+      "excerpt": "| Product | Auth | Deploy Model | Account | |---|---|---|---| | AlphaClaw (internal) | Slack OAuth -> JWT | Bare metal / Docker | LastRev |"
+    },
+    {
+      "source": "docs/core-concepts/repository-relationships.md",
+      "route": "/core-concepts/repository-relationships",
+      "title": "Repository Relationships",
+      "description": "Ownership boundaries and required sync behavior across docs and product repos.",
+      "excerpt": "| Repository | Owns | |---|---| | `alphaagent-docs` | Human-readable docs, IA, navigation, role guidance, release notes, compatibility matrix |"
+    },
+    {
+      "source": "docs/dashboard/overview.md",
+      "route": "/dashboard/overview",
+      "title": "Dashboard Guide",
+      "description": "How to operate the shared React dashboard safely across product modes.",
+      "excerpt": "The dashboard is the primary user interface for AlphaAgent and AlphaClaw operations. - **Owner/Admin:** full configuration and operational access based on feature availability - **Member:** limited operational access based on role and enabled sections"
+    },
+    {
+      "source": "docs/dashboard/sections-reference.md",
+      "route": "/dashboard/sections-reference",
+      "title": "Dashboard Sections Reference",
+      "description": "Section-by-section operational guidance, role considerations, and setup prerequisites.",
+      "excerpt": "Use this as an operator reference when enabling or troubleshooting dashboard sections. | Section | Typical role access | Purpose | Key prerequisites | |---|---|---|---|"
+    },
+    {
+      "source": "docs/faq.md",
+      "route": "/faq",
+      "title": "FAQ",
+      "description": "Frequently asked operational questions.",
+      "excerpt": "Yes. All docs are public and do not include customer-private data. No. AlphaClaw source and script-level details remain in the AlphaClaw repository. This site links to that source where relevant. Yes. Docs versions are aligned with AlphaAgent releases and include AlphaClaw/OpenClaw compatibility mapping."
+    },
+    {
+      "source": "docs/getting-started/quickstart.md",
+      "route": "/getting-started/quickstart",
+      "title": "Quickstart",
+      "description": "Quick path for owners and admins to stand up and validate an AlphaAgent deployment.",
+      "excerpt": "1. Confirm your target release and compatibility in [Version Matrix](../versions/version-matrix.mdx). 2. Validate role assignments with [Roles & Permissions](../roles-permissions/roles-matrix.md). 3. Complete baseline [Dashboard setup](../dashboard/overview.md)."
+    },
+    {
+      "source": "docs/getting-started/welcome.md",
+      "route": "/",
+      "title": "AlphaAgent Documentation",
+      "description": "Public documentation for AlphaAgent and supporting AlphaClaw/OpenClaw workflows.",
+      "excerpt": "This site is the public source of documentation for: - **AlphaAgent** managed product workflows - **AlphaClaw** self-hosting and deployment references"
+    },
+    {
+      "source": "docs/integrations/atlassian.md",
+      "route": "/integrations/atlassian",
+      "title": "Atlassian Integration",
+      "description": "Connect Atlassian services for Jira/Confluence workflows.",
+      "excerpt": "Use Atlassian integration for Jira and Confluence automation, lookup, and workflow actions. - Atlassian OAuth app setup with proper redirect/callback - Product-specific scopes for Jira/Confluence actions"
+    },
+    {
+      "source": "docs/integrations/contentful.md",
+      "route": "/integrations/contentful",
+      "title": "Contentful Integration",
+      "description": "Connect Contentful for content retrieval and publishing workflows.",
+      "excerpt": "Use Contentful integration to read and update content models or entries used in assistant workflows. - Contentful OAuth/API credential path configured - Environment-specific access to target spaces/environments"
+    },
+    {
+      "source": "docs/integrations/github.md",
+      "route": "/integrations/github",
+      "title": "GitHub Integration",
+      "description": "Connect GitHub for repository-aware workflows.",
+      "excerpt": "Use GitHub integration for repository context, PR/issue workflows, and source-driven operations. - Organization/repository access required for target repos - Scope should be limited to required read/write behavior"
+    },
+    {
+      "source": "docs/integrations/google.md",
+      "route": "/integrations/google",
+      "title": "Google Integration",
+      "description": "Connect Google services for workspace and content workflows.",
+      "excerpt": "Use Google integration for Workspace-adjacent workflows that require authorized API access. - OAuth client configured for your environment - Least privilege scopes aligned to enabled features"
+    },
+    {
+      "source": "docs/integrations/linear.md",
+      "route": "/integrations/linear",
+      "title": "Linear Integration",
+      "description": "Connect Linear for issue tracking and team workflow operations.",
+      "excerpt": "Use Linear integration to read and manage issues, projects, and workflow metadata. - Linear OAuth app configured with callback URL - Workspace-level authorization for required teams/projects"
+    },
+    {
+      "source": "docs/integrations/netlify.md",
+      "route": "/integrations/netlify",
+      "title": "Netlify Integration",
+      "description": "Connect Netlify for deploy and site operations workflows.",
+      "excerpt": "Use Netlify integration for deployment trigger, status, and site-management workflows. - Netlify OAuth/app authorization for target sites - Scope for deploy operations where needed"
+    },
+    {
+      "source": "docs/integrations/overview.md",
+      "route": "/integrations/overview",
+      "title": "Integrations Overview",
+      "description": "Integration architecture, setup workflow, and operational guardrails.",
+      "excerpt": "Integrations are configured through the dashboard and integration portal flows. The portal handles OAuth/API key flows and stores routing and token metadata according to active environment settings. - [GitHub](./github.md) - [Google](./google.md)"
+    },
+    {
+      "source": "docs/operations/deployment-lifecycle.md",
+      "route": "/operations/deployment-lifecycle",
+      "title": "Deployment Lifecycle",
+      "description": "Release and deployment lifecycle for staging and production.",
+      "excerpt": "1. Feature branch and PR workflow. 2. Merge into active release branch. 3. Staging deployment validation."
+    },
+    {
+      "source": "docs/operations/troubleshooting.md",
+      "route": "/operations/troubleshooting",
+      "title": "Troubleshooting",
+      "description": "Common operator failures and fast remediation guidance.",
+      "excerpt": "Symptoms: - Repeated `401` - OAuth callback failures"
+    },
+    {
+      "source": "docs/operations/update-openclaw.md",
+      "route": "/operations/update-openclaw",
+      "title": "Updating OpenClaw",
+      "description": "Safe OpenClaw version update and rollback flow.",
+      "excerpt": "1. Check current deployed versions. 2. Build/deploy target OpenClaw version to staging first. 3. Validate functional and channel behavior."
+    },
+    {
+      "source": "docs/repo-integration/agent-knowledge-sync.md",
+      "route": "/repo-integration/agent-knowledge-sync",
+      "title": "Agent Knowledge Sync",
+      "description": "How docs content is exported for in-instance bot retrieval.",
+      "excerpt": "Allow provisioned instance bots to answer product workflow questions using a deterministic local docs bundle. - Build an `agent-knowledge.json` artifact from docs content. - Sync that artifact into provisioned instance workspaces during deployment/update."
+    },
+    {
+      "source": "docs/repo-integration/docs-impact-policy.md",
+      "route": "/repo-integration/docs-impact-policy",
+      "title": "Docs Impact Policy",
+      "description": "Cross-repo policy for keeping docs aligned with product changes.",
+      "excerpt": "Any user-visible or operator-visible change in `alphaclaw` or `alphaagent` must include: - A linked docs PR in `alphaagent-docs`, or - A `docs-not-required` label with explicit reasoning"
+    },
+    {
+      "source": "docs/roles-permissions/roles-matrix.md",
+      "route": "/roles-permissions/roles-matrix",
+      "title": "Roles and Permissions",
+      "description": "Owner, Admin, and Member capability matrix for AlphaAgent operations.",
+      "excerpt": "- **Owner**: full account governance, security, billing, and release-level controls. - **Admin**: day-to-day configuration and operations without ownership-level account controls. - **Member**: scoped usage and interaction permissions."
+    },
+    {
+      "source": "docs/security-compliance/controls.md",
+      "route": "/security-compliance/controls",
+      "title": "Security and Compliance Controls",
+      "description": "Security controls currently implemented across deployment, auth, and runtime operations.",
+      "excerpt": "The platform applies defense-in-depth controls across auth, transport, secrets, infrastructure, and runtime boundaries. - No inbound ports on EC2 instances (SSM Session Manager access model) - Secrets delivered at runtime via IAM role + controlled assembly path"
+    },
+    {
+      "source": "docs/team-management/overview.md",
+      "route": "/team-management/overview",
+      "title": "Team Management",
+      "description": "Team setup, access assignment, and operational governance.",
+      "excerpt": "- Owner: full control - Admin: delegated role and membership control based on policy - Member: no direct team administration"
+    },
+    {
+      "source": "docs/versions/find-my-version.md",
+      "route": "/versions/find-my-version",
+      "title": "Find My Version",
+      "description": "How users and operators identify instance versions and match the right docs version.",
+      "excerpt": "1. Check deployed AlphaAgent release metadata from your deployment process. 2. Check runtime OpenClaw version from your instance update/status commands. 3. Open matching docs version in the version selector."
+    },
+    {
+      "source": "docs/versions/version-matrix.mdx",
+      "route": "/versions/version-matrix",
+      "title": "Version Matrix",
+      "description": "Compatibility mapping for AlphaAgent, AlphaClaw, and OpenClaw.",
+      "excerpt": "<VersionMatrixTable /> - Docs versions are cut with AlphaAgent releases. - Each docs version must pin compatible AlphaClaw and OpenClaw versions."
+    }
+  ]
+}

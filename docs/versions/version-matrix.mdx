@@ -1,0 +1,23 @@
+---
+title: Version Matrix
+description: Compatibility mapping for AlphaAgent, AlphaClaw, and OpenClaw.
+---
+
+import VersionMatrixTable from '@site/src/components/VersionMatrixTable';
+
+## Compatibility matrix
+
+<VersionMatrixTable />
+
+## Update policy
+
+- Docs versions are cut with AlphaAgent releases.
+- Each docs version must pin compatible AlphaClaw and OpenClaw versions.
+- Matrix updates are release-blocking changes.
+
+## Release checklist
+
+1. Update `src/data/version-matrix.json`.
+2. Run `npm run docs:version:cut -- <version>`.
+3. Verify previous versions remain accessible.
+4. Validate links/build and merge before shipping.

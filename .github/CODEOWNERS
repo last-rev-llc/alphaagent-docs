@@ -1,0 +1,7 @@
+* @bradtaylor
+
+docs/security-compliance/** @bradtaylor
+docs/versions/** @bradtaylor
+docs/repo-integration/** @bradtaylor
+src/data/version-matrix.json @bradtaylor
+agent-knowledge/** @bradtaylor

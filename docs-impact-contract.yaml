@@ -1,0 +1,26 @@
+version: 1
+owner: bradtaylor
+policy:
+  description: Product PRs that change user-visible or operator-visible behavior must include linked docs updates.
+  allow_docs_not_required_label: true
+  docs_not_required_label: docs-not-required
+repos:
+  alphaclaw:
+    required_paths:
+      - packages/dashboard/**
+      - dashboard/**
+      - portal/**
+      - scripts/**
+      - infrastructure/**
+      - lib/**
+  alphaagent:
+    required_paths:
+      - dashboard/**
+      - packages/dashboard/**
+      - scripts/**
+      - docker/**
+      - auth/**
+      - integrations/**
+release_gate:
+  require_docs_resolution: true
+  require_version_matrix_update_for_release: true
